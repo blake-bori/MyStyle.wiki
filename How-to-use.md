@@ -22,6 +22,7 @@ When you select a category, request it from the server and the server shows you 
 
 ![image](https://user-images.githubusercontent.com/76082792/145706881-699ef095-c8da-4c64-82e8-e4771b4fae0d.png)
 
+
 You can check detailed information such as 3d models and images of the product on the product information page.
 
 If you want a product, you can choose and save the size.
