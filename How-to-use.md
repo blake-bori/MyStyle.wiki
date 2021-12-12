@@ -40,7 +40,7 @@ If you select one top and one bottom you want to try on, your mannequin in that 
 ![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
 ***
 
-# Video Link
+# 4. Video Link
 
 ## Proposal Video
 
