@@ -1,4 +1,50 @@
-# 1. login & Register
+# 1. Login & Register
 
-It's free to look around clothes on the web page, but login is essential for the function of steaming clothes and putting them on mannequins.
+It's free to look around clothes on the web page,
+but login is essential for the function of virtual fitting system.
 When signing up as a member, you can make virtual mannequins similar to your body.
+
+## * Make own mannequin
+Make your own mannequin similar to your body using several slider bars that can control body figure values.
+
+![register](https://user-images.githubusercontent.com/76082792/145706849-d50df137-cf4f-45c1-9766-25e90c8e61ea.png)
+
+***
+
+
+# 2. Look around at the clothes
+
+Filter into several categories and look around to see if there are clothes you want.
+
+The filtering list includes "All", "Men", "Woman", "Top", and "Bottom".
+
+When you select a category, request it from the server and the server shows you the product list.
+
+![image](https://user-images.githubusercontent.com/76082792/145706881-699ef095-c8da-4c64-82e8-e4771b4fae0d.png)
+
+You can check detailed information such as 3d models and images of the product on the product information page.
+
+If you want a product, you can choose and save the size.
+
+![image](https://user-images.githubusercontent.com/76082792/145706895-73ff6340-55da-45fd-8e8f-ef9dbdbce4de.png)
+
+***
+
+# 3. Virtual Fitting System
+
+You can look around the clothes you saved or you can look at them separately(top, bottom).
+
+If you select one top and one bottom you want to try on, your mannequin in that outfit will be rendered 3D on the screen.
+
+![image](https://user-images.githubusercontent.com/76082792/145707194-73486cbc-3b5e-4892-ae54-3f22182ef7f7.png)
+![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
+***
+
+## Proposal Video
+
+[![image](https://user-images.githubusercontent.com/76082792/145707260-5cc8ae68-2e26-416d-94c6-21669c6aebde.png)](https://youtu.be/EJ-sbaZNy8U)
+
+## Demo Video
+
+[![image](https://user-images.githubusercontent.com/76082792/145707272-3ecb633e-89c7-42c0-be98-b51696e15cab.png)](https://youtu.be/OCAQw_VVRME)
+
