@@ -4,7 +4,7 @@ It's free to look around clothes on the web page,
 but login is essential for the function of virtual fitting system.
 When signing up as a member, you can make virtual mannequins similar to your body.
 
-## * Make own mannequin
+## Make own mannequin
 Make your own mannequin similar to your body using several slider bars that can control body figure values.
 
 ![register](https://user-images.githubusercontent.com/76082792/145706849-d50df137-cf4f-45c1-9766-25e90c8e61ea.png)
