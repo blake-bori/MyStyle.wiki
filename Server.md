@@ -1,4 +1,4 @@
-## Server Structure
+## Server API & Structure
 
 In order to efficiently manage database including user information, clothes information, and clothes 3d model, we built our own server, using Aws cloud service, EC2. Mysql was used for db management, and node.js and express framework were used for backend logic.
 <br/>
