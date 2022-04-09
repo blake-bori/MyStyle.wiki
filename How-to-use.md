@@ -1,4 +1,29 @@
-# 1. Login & Register
+# 1. How to install and run
+1. Install Node.js
+  <br>`nodejs.org/ko/download/`
+
+2. Open the Terminal(Command Prompt, Powershell, ...) and move directory to project’s FE directory
+
+3. Check the version of Node.js
+  <br> `node –v`
+
+4. Check the version of npm
+  <br>`npm –v`
+
+5. Install vue.js
+  <br>`npm install vue`
+
+6. Install dependencies of Mystyle
+  <br>`npm install`
+
+7. Start Frontend
+  <br>`npm run serve`
+
+8. Connect to Mystyle Web Site (Depend on environment)
+  <br>`http://localhost:8080/`
+
+
+# 2. Login & Register
 
 It's free to look around clothes on the web page,
 but login is essential for the function of virtual fitting system.
@@ -12,7 +37,7 @@ Make your own mannequin similar to your body using several slider bars that can 
 ***
 
 
-# 2. Look around at the clothes
+# 3. Look around at the clothes
 
 Filter into several categories and look around to see if there are clothes you want.
 
@@ -31,7 +56,7 @@ If you want a product, you can choose and save the size.
 
 ***
 
-# 3. Virtual Fitting System
+# 4. Virtual Fitting System
 
 You can look around the clothes you saved or you can look at them separately(top, bottom).
 
@@ -41,7 +66,7 @@ If you select one top and one bottom you want to try on, your mannequin in that 
 ![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
 ***
 
-# 4. Video Link
+# 5. Video Link
 
 ## Proposal Video
 
