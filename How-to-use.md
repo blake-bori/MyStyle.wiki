@@ -1,26 +1,26 @@
 # 1. How to install and run
-1. Install Node.js
-  <br>`nodejs.org/ko/download/`
+1.  Install Node.js
+   <br>`nodejs.org/ko/download/`
 
-2. Open the Terminal(Command Prompt, Powershell, ...) and move directory to project’s FE directory
+2.  Open the Terminal(Command Prompt, Powershell, ...) and move directory to project’s FE directory
 
-3. Check the version of Node.js
-  <br> `> node –v`
+3.  Check the version of Node.js
+   <br> `> node –v`
 
-4. Check the version of npm
-  <br>`> npm –v`
+4.  Check the version of npm
+   <br>`> npm –v`
 
-5. Install vue.js
-  <br>`> npm install vue`
+5.  Install vue.js
+   <br>`> npm install vue`
 
-6. Install dependencies of Mystyle
-  <br>`> npm install`
+6.  Install dependencies of Mystyle
+   <br>`> npm install`
 
-7. Start Frontend
-  <br>`> npm run serve`
+7.  Start Frontend
+   <br>`> npm run serve`
 
-8. Connect to Mystyle Web Site (Depend on environment)
-  <br>`http://localhost:8080/`
+8.  Connect to Mystyle Web Site (Depend on environment)
+   <br>`http://localhost:8080/`
 
 
 # 2. Login & Register
