@@ -29,10 +29,13 @@
 
 It's free to look around clothes on the web page,
 but login is essential for the function of virtual fitting system.
+
 When signing up as a member, you can make virtual mannequins similar to your body.
 
 ## Make own mannequin
 Make your own mannequin similar to your body using several slider bars that can control body figure values.
+
+Membership registration is complete when you complete your mannequin.
 
 ![register](https://user-images.githubusercontent.com/76082792/145706849-d50df137-cf4f-45c1-9766-25e90c8e61ea.png)
 
@@ -63,6 +66,8 @@ If you want a product, you can choose and save the size.
 You can look around the clothes you saved or you can look at them separately(top, bottom).
 
 If you select one top and one bottom you want to try on, your mannequin in that outfit will be rendered 3D on the screen.
+
+Use the mouse to rotate the mannequin to check the fitted clothes.
 
 ![image](https://user-images.githubusercontent.com/76082792/145707194-73486cbc-3b5e-4892-ae54-3f22182ef7f7.png)
 ![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
