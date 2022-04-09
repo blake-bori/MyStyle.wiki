@@ -24,6 +24,7 @@
 8.  Connect to Mystyle Web Site (Depend on environment)
    <br>`http://localhost:8080/`
 
+***
 
 ## Login & Register
 
@@ -82,5 +83,7 @@ Proposal Video
 Demo Video
 
 [![image](https://user-images.githubusercontent.com/76082792/145707272-3ecb633e-89c7-42c0-be98-b51696e15cab.png)](https://youtu.be/OCAQw_VVRME)
+
+***
 
 # Back-End
