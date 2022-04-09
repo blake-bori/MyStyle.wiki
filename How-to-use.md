@@ -1,4 +1,6 @@
-# 1. How to install and run
+# Front-End
+
+## How to install and run
 1.  Install Node.js
    <br>`nodejs.org/ko/download/`
 
@@ -23,7 +25,7 @@
    <br>`http://localhost:8080/`
 
 
-# 2. Login & Register
+## Login & Register
 
 It's free to look around clothes on the web page,
 but login is essential for the function of virtual fitting system.
@@ -37,7 +39,7 @@ Make your own mannequin similar to your body using several slider bars that can 
 ***
 
 
-# 3. Look around at the clothes
+## Look around at the clothes
 
 Filter into several categories and look around to see if there are clothes you want.
 
@@ -56,7 +58,7 @@ If you want a product, you can choose and save the size.
 
 ***
 
-# 4. Virtual Fitting System
+## Virtual Fitting System
 
 You can look around the clothes you saved or you can look at them separately(top, bottom).
 
@@ -66,13 +68,14 @@ If you select one top and one bottom you want to try on, your mannequin in that 
 ![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
 ***
 
-# 5. Video Link
+## Video Link
 
-## Proposal Video
+Proposal Video
 
 [![image](https://user-images.githubusercontent.com/76082792/145707260-5cc8ae68-2e26-416d-94c6-21669c6aebde.png)](https://youtu.be/EJ-sbaZNy8U)
 
-## Demo Video
+Demo Video
 
 [![image](https://user-images.githubusercontent.com/76082792/145707272-3ecb633e-89c7-42c0-be98-b51696e15cab.png)](https://youtu.be/OCAQw_VVRME)
 
+# Back-End
