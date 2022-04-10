@@ -87,3 +87,27 @@ Demo Video
 ***
 
 # Back-End
+
+
+## How to install and run
+
+1. Prepare server environment
+In this project we used AWS EC2, MySQL. You can just use localhost.
+
+2. Install Node.js
+<br>`nodejs.org/ko/download/`
+
+3. Check version of Node.js
+node -v
+
+4. Set project settings
+npm init
+
+5. Install Express.js
+npm install express --save
+
+6. 
+
+7. Start Server
+node index.js
+
