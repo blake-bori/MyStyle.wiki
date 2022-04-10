@@ -98,16 +98,27 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 <br>`nodejs.org/ko/download/`
 
 3. Check version of Node.js
-node -v
+<br> `> node –v`
 
 4. Set project settings
-npm init
+<br> `> npm init`
 
 5. Install Express.js
-npm install express --save
+<br> `> npm install express --save`
 
-6. 
+6. Connect DB
+Create database.js in /config.
+Import mysql and createPool with required information(host, user, port, database)
 
-7. Start Server
-node index.js
+7. Create Secret.js
+Use Secret key to encode user password.
 
+8. Create S3.js
+Connect S3 to store and manage file(obj).
+Needs Secret key and client id to connect S3.
+
+9. Start Server
+<br> `> node index.js`
+
+10. Test APIs
+<br> `> https://IP address(localhost):port/app/test`
