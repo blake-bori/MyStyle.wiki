@@ -107,15 +107,15 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 <br> `> npm install express --save`
 
 6. Connect DB
-Create database.js in /config.
-Import mysql and createPool with required information(host, user, port, database)
+<br> Create database.js in /config.
+<br> Import mysql and createPool with required information(host, user, port, database)
 
 7. Create Secret.js
-Use Secret key to encode user password.
+<br> Use Secret key to encode user password.
 
 8. Create S3.js
-Connect S3 to store and manage file(obj).
-Needs Secret key and client id to connect S3.
+<br> Connect S3 to store and manage file(obj).
+<br> Needs Secret key and client id to connect S3.
 
 9. Start Server
 <br> `> node index.js`
