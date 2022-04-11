@@ -125,3 +125,6 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 
 ## API List
 ![api](https://user-images.githubusercontent.com/80459739/162673418-53453409-86b2-4b55-8adf-20a5a3fbc459.png)
+
+## DB Structure
+![dbs](https://user-images.githubusercontent.com/80459739/162674350-5711885a-25dc-4a4a-81aa-5a212b756cc6.png)
