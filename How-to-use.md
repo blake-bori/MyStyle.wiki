@@ -122,3 +122,6 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 
 10. Test APIs
 <br> `> https://IP address(localhost):port/app/test`
+
+## API List
+![api](https://user-images.githubusercontent.com/80459739/162673418-53453409-86b2-4b55-8adf-20a5a3fbc459.png)
