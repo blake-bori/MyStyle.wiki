@@ -132,6 +132,7 @@ In order to efficiently manage database including user information, clothes info
 <img src="https://img.shields.io/badge/aws-232F3E?style=for-the-badge&logo=aws&logoColor=white">
 <img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 </p>
+
 ![api](https://user-images.githubusercontent.com/80459739/162673418-53453409-86b2-4b55-8adf-20a5a3fbc459.png)
 
 ## DB Structure
