@@ -74,18 +74,6 @@ Use the mouse to rotate the mannequin to check the fitted clothes.
 ![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
 ***
 
-## Video Link
-
-Proposal Video
-
-[![image](https://user-images.githubusercontent.com/76082792/145707260-5cc8ae68-2e26-416d-94c6-21669c6aebde.png)](https://youtu.be/EJ-sbaZNy8U)
-
-Demo Video
-
-[![image](https://user-images.githubusercontent.com/76082792/145707272-3ecb633e-89c7-42c0-be98-b51696e15cab.png)](https://youtu.be/OCAQw_VVRME)
-
-***
-
 # Back-End
 
 
