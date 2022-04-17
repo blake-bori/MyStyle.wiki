@@ -119,7 +119,7 @@ App.prototype.setHumanDefaults = function() {
     this.human.setSkin("young_asian_female/young_asian_female.json");
     this.human.proxies.toggleProxy("Low-Poly", true);
 
-    this.human.mesh.material.materials[0].color = new THREE.Color(0.6451834425332652, 0.541358126188251, 0.46583313890034395);
+    this.human.mesh.material.materials[0].color = new THREE.Color(R, G, B);
 };
 ```
 
