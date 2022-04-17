@@ -254,3 +254,57 @@ bpy.ops.object.modifier_apply(modifier="Cloth")
 
 bpy.ops.export_scene.gltf(filepath=resultPath)
 ```
+
+## Python Shell to implement python file
+
+```javascript
+const { PythonShell } = require("python-shell");
+
+var python = require('python-shell');
+    # 파이썬 셸 실행을 위한 옵션
+    var options = {
+        mode: 'text',
+        scriptPath: '',
+        args: [filename, topFile, bottomFile, resultLocation,175]
+    };
+    # 파이썬 파일 실행하기
+    PythonShell.run('modeling.py', options, function (err, results) {
+        if (err) {
+            console.log(err)
+            throw err;
+        }
+        console.log(results);
+
+```
+
+## Upload File to S3 server
+
+```javascript
+const AWS = require('aws-sdk');
+
+# S3 업로드하기 위한 파라미터
+   const s3 = new AWS.S3({
+         accessKeyId: accessid,
+         secretAccessKey: secretkey,
+         region: 'ap-northeast-2',
+              Bucket: bucketName
+         });
+
+         const params = {
+              Bucket: 'bucketName',
+              Key: resultLocation,
+              Body: data
+          };
+# S3에 파일 업로드하기
+         s3.upload(params, async function(err, data) {
+              if (err) {
+                 //throw err;
+                 console.log('error')
+                 console.log(err)
+               } else {
+                  console.log(`File uploaded successfully.`);
+                  console.log(data.Location)
+                 
+               }
+         });
+```
