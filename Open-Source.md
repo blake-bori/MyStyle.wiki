@@ -16,9 +16,9 @@ export async function axiosFunc(url, parameter) {
 }
 ```
 
-> url: Additional url after baseURL in http module
+> `url`: Additional url after baseURL in http module
 
-> parameter: Data to be sent to that url(server)
+> `parameter`: Data to be sent to that url(server)
 
 ---------------------------------------
 
@@ -51,11 +51,11 @@ func(context, data) {
 this.$store.dispatch("func", data);
 ```
 
-> **Data**: Data to be sent to the server
+> `Data`: Data to be sent to the server
 
-> **apiModule.axiosFunc(data)**: Use axios to call “axiosFunc” and send data
+> `apiModule.axiosFunc(data)`: Use axios to call “axiosFunc” and send data
 
-> **context.commit("responseFunc", response.data.result)**: Responses received from server send data of response while calling “responsFunc”
+> `context.commit("responseFunc", response.data.result)`: Responses received from server send data of response while calling “responsFunc”
 
 --------------
 
@@ -167,10 +167,11 @@ Promise.all(_.values(loadUrls).map((url) => new Promise((resolve, reject) => loa
     });
 ```
 
-[makehuman-js](https://github.com/makehuman-js/makehuman-js)
+reference: [makehuman-js](https://github.com/makehuman-js/makehuman-js)
 
 ## 3d-model-viewer
-[vue-3d-model](https://github.com/hujiulong/vue-3d-model)
+Open source rendering 3d models such as obj, gltf, and fbx in vue.js environment<br>
+reference: [vue-3d-model](https://github.com/hujiulong/vue-3d-model)
 
 # Back-End
 
