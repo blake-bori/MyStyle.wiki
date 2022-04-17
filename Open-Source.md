@@ -1,6 +1,6 @@
 # Front-End
 ## HTTP communication (axios, asynchronous function)
-### Usgin axios for HTTP communication
+**Usgin axios for HTTP communication**
 
 ```javascript
 const instance = axios.create({
@@ -22,7 +22,7 @@ export async function axiosFunc(url, parameter) {
 
 ---------------------------------------
 
-### vue.js as asynchronous function
+**vue.js as asynchronous function**
 
 ```javascript
 func(context, data) {
@@ -61,7 +61,7 @@ this.$store.dispatch("func", data);
 
 ## makehuman-js
 
-### main.js using makehuman-js
+**main.js using makehuman-js**
 ```javascript
 App.prototype.init = function init() {
         self = this;
@@ -138,7 +138,7 @@ App.prototype.sendModel = function() {
 }
 ```
 
-### use
+**use**
 
 ```javascript
 var loadUrls = {
