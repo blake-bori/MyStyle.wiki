@@ -112,7 +112,6 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 <br> `> https://IP address(localhost):port/app/test`
 
 ## API List
-In order to efficiently manage database including user information, clothes information, and clothes 3d model, we built our own server, using Aws cloud service, EC2. Mysql was used for db management, and node.js and express framework were used for backend logic.
 <br/>
 <p align="left">
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">
