@@ -282,7 +282,7 @@ var python = require('python-shell');
 ```javascript
 const AWS = require('aws-sdk');
 
- # Parameters to upload to S3
+ // Parameters to upload to S3
    const s3 = new AWS.S3({
          accessKeyId: accessid,
          secretAccessKey: secretkey,
@@ -295,7 +295,7 @@ const AWS = require('aws-sdk');
               Key: resultLocation,
               Body: data
           };
- # Upload File to S3
+ // Upload File to S3
          s3.upload(params, async function(err, data) {
               if (err) {
                  //throw err;
