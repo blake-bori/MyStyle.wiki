@@ -123,15 +123,19 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 ![api](https://user-images.githubusercontent.com/80459739/162673418-53453409-86b2-4b55-8adf-20a5a3fbc459.png)
 
 |Index|Method|URI|Description|
-|--|----|---|
-
-|Index|Method|URI|Description|
 |------|---|---|---|
-|:1|POST|/app/users|회원가입|
-|:2|POST|/app/users/login|로그인|
-|:2|POST|/app/users/login|로그인|
-|:2|POST|/app/users/login|로그인|
-|:2|POST|/app/users/login|로그인|
+|1|POST|/app/users|Signin|
+|2|POST|/app/users/login|Login|
+|3|GET|/app/users/:userIdx/heart|My Page(Like List)|
+|4|GET|/app/users/:userIdx|My Page(My Info)|
+|5|GET|/app/shop/main?sort=|Main Page|
+|6|GET|/app/shop?category=?sort=|Shopping Page|
+|7|GET|/app/shop/clothes/:clothesIdx|Clothes Detail|
+|8|POST|/app/shop/heart|Like Clothes|
+|9|POST|/app/shop/purchase|Buy Clothes|
+|10|POST|/app/shop/model|Fit Clothes|
+|11|PATCH|/app/users/:userIdx|Update My Info|
+|12|PATCH|/app/shop/heart|Unlike Clothes|
 
 ## DB Structure
 ![dbs](https://user-images.githubusercontent.com/80459739/162674350-5711885a-25dc-4a4a-81aa-5a212b756cc6.png)
