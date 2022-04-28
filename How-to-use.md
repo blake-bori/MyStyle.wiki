@@ -120,8 +120,6 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 <img src="https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 </p>
 
-![api](https://user-images.githubusercontent.com/80459739/162673418-53453409-86b2-4b55-8adf-20a5a3fbc459.png)
-
 |Index|Method|URI|Description|
 |------|---|---|---|
 |1|POST|/app/users|Signin|
@@ -136,6 +134,7 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 |10|POST|/app/shop/model|Fit Clothes|
 |11|PATCH|/app/users/:userIdx|Update My Info|
 |12|PATCH|/app/shop/heart|Unlike Clothes|
+<br>
 
 ## DB Structure
 ![dbs](https://user-images.githubusercontent.com/80459739/162674350-5711885a-25dc-4a4a-81aa-5a212b756cc6.png)
