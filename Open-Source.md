@@ -179,13 +179,13 @@ reference: [vue-3d-model](https://github.com/hujiulong/vue-3d-model)
 ```python
 import bpy
 import sys
-# 사람 모델에 요청한 상의, 하의를 입힌 결과값 
+# Result of dressing up model with requested top and bottom 
 
-# scene 내의 모든 오브젝트 삭제
+# Delete every object in scene
 bpy.ops.object.select_all(action="SELECT")
 bpy.ops.object.delete()
 
-# 사람 파일 위치, 상의 파일 위치, 하의 파일 위치, 결과 저장 위치, 키
+# Human File location, Top File location, Bottom File location, Result File location, height
 humanFilePath=sys.argv[1]
 topFilePath=sys.argv[2]
 bottomFilePath=sys.argv[3]
@@ -261,13 +261,13 @@ bpy.ops.export_scene.gltf(filepath=resultPath)
 const { PythonShell } = require("python-shell");
 
 var python = require('python-shell');
-    # 파이썬 셸 실행을 위한 옵션
+#Options to execute python shell
     var options = {
         mode: 'text',
         scriptPath: '',
         args: [filename, topFile, bottomFile, resultLocation,175]
     };
-    # 파이썬 파일 실행하기
+#Execute python file
     PythonShell.run('modeling.py', options, function (err, results) {
         if (err) {
             console.log(err)
@@ -282,7 +282,7 @@ var python = require('python-shell');
 ```javascript
 const AWS = require('aws-sdk');
 
-# S3 업로드하기 위한 파라미터
+# Parameters to upload to S3
    const s3 = new AWS.S3({
          accessKeyId: accessid,
          secretAccessKey: secretkey,
@@ -295,7 +295,7 @@ const AWS = require('aws-sdk');
               Key: resultLocation,
               Body: data
           };
-# S3에 파일 업로드하기
+# Upload File to S3
          s3.upload(params, async function(err, data) {
               if (err) {
                  //throw err;
