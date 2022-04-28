@@ -261,13 +261,13 @@ bpy.ops.export_scene.gltf(filepath=resultPath)
 const { PythonShell } = require("python-shell");
 
 var python = require('python-shell');
- # Options to execute python shell
+ // Options to execute python shell
     var options = {
         mode: 'text',
         scriptPath: '',
         args: [filename, topFile, bottomFile, resultLocation,175]
     };
- # Execute python file
+ // Execute python file
     PythonShell.run('modeling.py', options, function (err, results) {
         if (err) {
             console.log(err)
