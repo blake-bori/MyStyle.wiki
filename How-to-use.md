@@ -124,6 +124,9 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 
 |Index|Method|URI|Description|
 |--|----|---|
+|테스트1|테스트2|테스트3|
+|테스트1|테스트2|테스트3|
+|테스트1|테스트2|테스트3|
 
 ## DB Structure
 ![dbs](https://user-images.githubusercontent.com/80459739/162674350-5711885a-25dc-4a4a-81aa-5a212b756cc6.png)
