@@ -125,11 +125,13 @@ In this project we used AWS EC2, MySQL. You can just use localhost.
 |Index|Method|URI|Description|
 |--|----|---|
 
-|제목|내용|설명|
-|------|---|---|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
-|테스트1|테스트2|테스트3|
+|Index|Method|URI|Description|
+|------|---|---|---|
+|:1|POST|/app/users|회원가입|
+|:2|POST|/app/users/login|로그인|
+|:2|POST|/app/users/login|로그인|
+|:2|POST|/app/users/login|로그인|
+|:2|POST|/app/users/login|로그인|
 
 ## DB Structure
 ![dbs](https://user-images.githubusercontent.com/80459739/162674350-5711885a-25dc-4a4a-81aa-5a212b756cc6.png)
