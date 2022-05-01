@@ -38,7 +38,7 @@ Make your own mannequin similar to your body using several slider bars that can 
 
 Membership registration is complete when you complete your mannequin.
 
-![register](https://user-images.githubusercontent.com/76082792/145706849-d50df137-cf4f-45c1-9766-25e90c8e61ea.png)
+<img src="https://user-images.githubusercontent.com/76082792/166139682-c44c4154-de93-4fec-a8a6-d6fbd4ac59d3.gif" width="800" height="600"/>
 
 ***
 
@@ -58,7 +58,7 @@ You can check detailed information such as 3d models and images of the product o
 
 If you want a product, you can choose and save the size.
 
-![image](https://user-images.githubusercontent.com/76082792/145706895-73ff6340-55da-45fd-8e8f-ef9dbdbce4de.png)
+<img src="https://user-images.githubusercontent.com/76082792/166139696-07b26aba-4acc-443a-b955-ca70e5b01b13.gif" width="600" height="400"/>
 
 ***
 
@@ -69,6 +69,8 @@ You can look around the clothes you saved or you can look at them separately(top
 If you select one top and one bottom you want to try on, your mannequin in that outfit will be rendered 3D on the screen.
 
 Use the mouse to rotate the mannequin to check the fitted clothes.
+
+<img src="https://user-images.githubusercontent.com/76082792/166140208-5c041a33-dd1e-4849-92ca-aa8a6bb4f858.gif" width="600" height="400"/>
 
 ![image](https://user-images.githubusercontent.com/76082792/145707194-73486cbc-3b5e-4892-ae54-3f22182ef7f7.png)
 ![image](https://user-images.githubusercontent.com/76082792/145707172-4987ce0f-4a9c-4885-bd70-3700b5691f53.png)
