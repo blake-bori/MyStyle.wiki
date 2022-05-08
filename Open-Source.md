@@ -1,7 +1,5 @@
 # Front-End
-## HTML template 
-Web page based on the open source template of colorlib<br>
-reference: [colorlib](https://colorlib.com)
+
 ## HTTP communication (axios, asynchronous function)
 **Usgin axios for HTTP communication**
 
@@ -175,6 +173,10 @@ reference: [makehuman-js](https://github.com/makehuman-js/makehuman-js)
 ## 3d-model-viewer
 Open source rendering 3d models such as obj, gltf, and fbx in vue.js environment<br>
 reference: [vue-3d-model](https://github.com/hujiulong/vue-3d-model)
+
+## HTML template 
+Web page based on the open source template of colorlib<br>
+reference: [colorlib](https://colorlib.com)
 
 # Back-End
 
